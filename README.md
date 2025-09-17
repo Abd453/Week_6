@@ -1,104 +1,109 @@
-# 🐍 Python Libraries Challenge
+# Ubuntu Image Fetcher
 
-## 📄 Description
-
-This challenge demonstrates the use of popular Python libraries to perform common data tasks: **NumPy**, **Pandas**, **Matplotlib**, and **Requests**. You will learn how to manipulate numerical data, explore datasets, visualize data, and fetch information from web APIs.
+*A Python program inspired by the Ubuntu philosophy: "I am because we are."*
 
 ---
 
-## 📁 Project Files
+## Overview
 
-* **`python_libraries_challenge.py`** – Python script demonstrating all required tasks.
-* **README.md** – This file.
-
----
-
-## ⚡ Tasks
-
-1. **NumPy**
-
-   * Create a NumPy array of numbers from 1 to 10.
-   * Calculate the mean of the array.
-
-2. **Pandas**
-
-   * Load a small dataset (dictionary or CSV).
-   * Display summary statistics using Pandas.
-
-3. **Requests**
-
-   * Fetch data from a public API.
-   * Print a key piece of information from the API response.
-
-4. **Matplotlib**
-
-   * Plot a simple line graph using a list of numbers.
+The **Ubuntu Image Fetcher** is a mindful tool that connects you to the wider internet community by fetching images from provided URLs and organizing them locally. It emphasizes **community, respect, and sharing** by handling errors gracefully, preventing duplicates, and ensuring safe downloads.
 
 ---
 
-## 🛠 How to Run
+## Project Folder Structure
 
-1. Ensure Python 3 is installed.
-2. Install required libraries:
+```
+Ubuntu_Image_Fetcher/
+│── README.md
+│── ubuntu_image_fetcher.py
+│── requirements.txt
+│── Fetched_Images/  # Directory where downloaded images are saved
+```
+
+---
+
+## Features
+
+* Fetch images from **one or multiple URLs** at once
+* Automatically **creates a `Fetched_Images` directory**
+* **Prevents duplicate downloads** by checking content
+* **Validates content type** to ensure only images are saved
+* **Limits file size** for security and practicality
+* Handles **network and file errors gracefully**
+* Generates **unique filenames** when needed
+
+---
+
+## Installation
+
+1. **Clone the repository**:
 
 ```bash
-pip install numpy pandas matplotlib requests
+git clone <your-github-repo-url>
+cd Ubuntu_Requests
 ```
 
-3. Run the script:
+2. **Install dependencies**:
 
 ```bash
-python python_libraries_challenge.py
+pip install -r requirements.txt
 ```
 
 ---
 
-## 📝 Example Outputs
+## Usage
 
-**NumPy:**
+Run the program using Python:
 
-```
-NumPy Array: [ 1  2  3  4  5  6  7  8  9 10]
-Mean: 5.5
-```
-
-**Pandas:**
-
-```
-Pandas DataFrame:
-      Name  Age  Score
-0    Alice   25     85
-1      Bob   30     90
-2  Charlie   35     95
-3    David   40     80
-4      Eva   45     75
-
-Summary Statistics:
-             Age      Score
-count   5.000000   5.000000
-mean   35.000000  85.000000
-std     7.905694   7.905694
-min    25.000000  75.000000
-25%    30.000000  80.000000
-50%    35.000000  85.000000
-75%    40.000000  90.000000
-max    45.000000  95.000000
+```bash
+python ubuntu_image_fetcher.py
 ```
 
-**Requests:**
+**Example Input:**
 
 ```
-API Response:
-Name: michael, Predicted Age: 70
+Please enter image URLs separated by commas: 
+https://example.com/image1.jpg, https://example.com/image2.png
 ```
 
-**Matplotlib:**
-
-* A line graph showing numbers squared from 1 to 10.
+The images will be saved to the `Fetched_Images/` directory.
 
 ---
 
-## 🚀 Notes
+## Ubuntu Principles Implemented
 
-* Students can modify the dataset, API, or plot to explore further.
-* Demonstrates integration of multiple Python libraries in one project.
+* **Community**: Connects to shared resources on the web
+* **Respect**: Handles errors without crashing or overwriting files
+* **Sharing**: Organizes fetched images for later appreciation
+* **Practicality**: Provides a functional tool to download images safely
+
+---
+
+## Requirements
+
+* Python 3.8+
+* `requests` library
+
+Install dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Notes
+
+* Only common image types (`.jpg`, `.png`, `.gif`, `.webp`) are allowed
+* Maximum file size is **10 MB** to prevent oversized downloads
+* Duplicate images are skipped to avoid redundancy
+
+---
+
+## License
+
+This project is open for learning and sharing. Please give credit when using it in your projects.
+
+---
+
+*"A person is a person through other persons." — Ubuntu Philosophy*
